@@ -5,3 +5,4 @@ dependencies:
   - daml-prim
   - daml-stdlib
   - daml-script
+components: [damlc:3.5.2]
