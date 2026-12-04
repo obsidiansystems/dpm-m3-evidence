@@ -18,4 +18,7 @@ registry:
   categories: []
   artifact-location: '@dpm-registry'
   audit-policy: prefer # options: require | prefer | none
-registry-dependencies: []
+registry-dependencies:
+  - obsidian-systems/data-default ^0.0.1
+data-dependencies:
+  - '@dpm-registry/dars/obsidian-systems/data-default:0.0.1@sha256:421b3cc6e48258b6be9e31db492963a7db8963a40b3a342902591738ce5cfc2b'
