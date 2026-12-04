@@ -5,4 +5,4 @@ dependencies:
   - daml-prim
   - daml-stdlib
   - daml-script
-components: [damlc:3.5.2]
+components: [damlc:3.5.2, oci://oci.canton.obsidian.systems/registry:latest@sha256:69289fd21750b795fbae48e0f815c6e4761db08fc041ae2531f25b71660eaf07]
