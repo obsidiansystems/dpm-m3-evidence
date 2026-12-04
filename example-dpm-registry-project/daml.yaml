@@ -1,0 +1,7 @@
+name: example-dpm-registry-project
+source: daml
+version: 0.0.1
+dependencies:
+  - daml-prim
+  - daml-stdlib
+  - daml-script
