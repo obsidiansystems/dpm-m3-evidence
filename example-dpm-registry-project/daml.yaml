@@ -5,4 +5,17 @@ dependencies:
   - daml-prim
   - daml-stdlib
   - daml-script
-components: [damlc:3.5.2, oci://oci.canton.obsidian.systems/registry:latest@sha256:69289fd21750b795fbae48e0f815c6e4761db08fc041ae2531f25b71660eaf07]
+components: [oci://europe-docker.pkg.dev/da-images/public/components/damlc:3.5.2@sha256:41603cd5f75a51cd7e41b7116f148a4be8f88257f939a685adc0a09e1e01450f, oci://oci.canton.obsidian.systems/registry:latest@sha256:69289fd21750b795fbae48e0f815c6e4761db08fc041ae2531f25b71660eaf07]
+artifact-locations:
+  '@dpm-registry':
+    url: oci://oci.canton.obsidian.systems:443
+    insecure: false
+registry:
+  url: https://registry.canton.obsidian.systems
+  identity-repository: https://github.com/daml-community/dpm-identity.git
+  author: null
+  description: null
+  categories: []
+  artifact-location: '@dpm-registry'
+  audit-policy: prefer # options: require | prefer | none
+registry-dependencies: []
