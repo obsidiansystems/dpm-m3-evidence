@@ -24,6 +24,6 @@ registry:
   #   ignore-audits   the newest versions, audited or not
   audit-policy: prefer-audited
 registry-dependencies:
-  - obsidian-systems/data-default ^0.0.1
+  - obsidian-systems/data-default >=0.0.1 <=0.1.0 ignore-audits
 data-dependencies:
   - '@dpm-registry/dars/obsidian-systems/data-default:0.0.1@sha256:421b3cc6e48258b6be9e31db492963a7db8963a40b3a342902591738ce5cfc2b'
