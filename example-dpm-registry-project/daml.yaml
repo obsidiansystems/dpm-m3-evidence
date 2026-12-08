@@ -5,4 +5,22 @@ dependencies:
   - daml-prim
   - daml-stdlib
   - daml-script
-components: [damlc:3.5.2, daml-script:3.5.2, oci://oci.canton.obsidian.systems/registry:0.0.4@sha256:160aa3997fc3ac481553ff206a452c850c0c8c7622a3b54ad38822fa696d0b5b]
+components: [oci://europe-docker.pkg.dev/da-images/public/components/damlc:3.5.2@sha256:41603cd5f75a51cd7e41b7116f148a4be8f88257f939a685adc0a09e1e01450f, oci://europe-docker.pkg.dev/da-images/public/components/daml-script:3.5.2@sha256:1e199dcf01c3bd2ad772f8cc6d486fff45fe441693cdfc4f0c73ca0dbbca6f8d, oci://oci.canton.obsidian.systems/registry:0.0.4@sha256:160aa3997fc3ac481553ff206a452c850c0c8c7622a3b54ad38822fa696d0b5b]
+artifact-locations:
+  '@dpm-registry':
+    url: oci://oci.canton.obsidian.systems:443
+    insecure: false
+registry:
+  url: https://registry.canton.obsidian.systems
+  identity-repository: https://github.com/daml-community/dpm-identity.git
+  author: null
+  description: null
+  categories: []
+  artifact-location: '@dpm-registry'
+  # Which versions of the registry dependencies to use. A dependency can
+  # override it with the same word after its constraint.
+  #   audited         only audited versions
+  #   prefer-audited  audited versions where the constraints allow it
+  #   ignore-audits   the newest versions, audited or not
+  audit-policy: prefer-audited
+registry-dependencies: []
